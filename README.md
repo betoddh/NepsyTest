@@ -3,6 +3,7 @@
 **Course:** Introduction to Human Computer Interaction  
 **Platform:** Meta Quest 3 (VR)  
 **Engine:** Unity 6000.5.4f1
+
 **Video link:** https://drive.google.com/file/d/1uaIEvPRI7GxA8rs9Pe2uuBNUvPgnvEiw/view?usp=drivesdk
 
 ## Project overview
